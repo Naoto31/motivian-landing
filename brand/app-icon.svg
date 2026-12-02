@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="sky" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#F7964F"/>
+      <stop offset="0.55" stop-color="#EE6E45"/>
+      <stop offset="1" stop-color="#E85D20"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFD08A"/>
+      <stop offset="0.7" stop-color="#FCB86E"/>
+      <stop offset="1" stop-color="#FCB86E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hillA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C9706A"/><stop offset="1" stop-color="#9C5C6C"/>
+    </linearGradient>
+    <linearGradient id="hillB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8E5A6E"/><stop offset="1" stop-color="#5E4566"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="1024" height="1024" rx="230"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1024" height="1024" fill="url(#sky)"/>
+    <circle cx="512" cy="850" r="170" fill="url(#sun)"/>
+    <path d="M0 800 C180 730 330 760 480 820 C640 880 820 770 1024 790 V1024 H0Z" fill="url(#hillA)"/>
+    <path d="M0 900 C220 850 420 870 600 920 C780 965 900 900 1024 880 V1024 H0Z" fill="url(#hillB)"/>
+  </g>
+  <path d="M312 650V262L512 462L712 262V650" fill="none" stroke="#FFF8F2" stroke-width="96" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
